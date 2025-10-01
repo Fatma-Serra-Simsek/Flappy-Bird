@@ -1,0 +1,11 @@
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\bin\Debug\KusOyunu.exe.config
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\bin\Debug\KusOyunu.exe
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\bin\Debug\KusOyunu.pdb
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.csproj.AssemblyReference.cache
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.FlappyBird.resources
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.Properties.Resources.resources
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.csproj.GenerateResource.cache
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.csproj.CoreCompileInputs.cache
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.exe
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.pdb
+C:\Users\serra\source\repos\KusOyunu\KusOyunu\obj\Debug\KusOyunu.exe.config
